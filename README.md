@@ -15,8 +15,5 @@ The highlight of the site is an integrated, browser-based logic game titled "Cyb
 * **Frontend Languages:** HTML5, CSS3, Vanilla JavaScript
 * **Design/Styling:** Flexbox, CSS Grid, Custom Animations
 
-## Showcase
-*(Drag and drop 1 or 2 screenshots of the Digital Agency homepage or the Cyber Breach game running here)*
-
 ## How to Run
 Since this is a client-side application, no server environment is required. Simply clone the repository and open the `index.html` file in any modern web browser.
